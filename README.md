@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [braindeadpt](https://github.com/braindeadpt) project's [oficinaos-diag](https://github.com/braindeadpt/oficinaos-diag). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original MIT license is kept unchanged.
+
 # OficinaDiag
 
 Windows USB phone-diagnostics tool — retro 90s/2000s terminal look,
